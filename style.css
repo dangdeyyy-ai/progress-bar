@@ -1,0 +1,115 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: "Poppins";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+.container {
+    background-color: white;
+    padding: 20px 30px;
+    max-width: 450px;
+    width: 95%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.title {
+    font-weight: 700;
+    font-size: 36px;
+}
+
+.bar {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    width: 100%;
+}
+
+.bar::before {
+    content: '';
+    background-color: grey;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 99%;
+    height: 4px;
+    z-index: 0;
+}
+
+.line {
+    background-color: rgb(0, 140, 255);
+    position: absolute;
+    z-index: 0;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 0%;
+    height: 5px;
+    transition: 0.2s ease;
+}
+
+.num {
+    font-weight: 700;
+    font-size: 18px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(189, 189, 189);
+    border: 3px solid grey;
+    color: white;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.active {
+    border: 3px solid rgb(94, 137, 255);
+    background-color: rgb(69, 171, 255);
+    color: rgb(255, 255, 255);
+    transition: 0.2s ease;
+}
+
+.button {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    font-weight: 700;
+    font-size: 16px;
+    padding: 10px 40px;
+    background-color: rgb(0, 162, 255);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+.btn:hover:active:not(:disabled) {
+    background-color: rgb(5, 109, 170);
+    transform: scale(0.97);
+    transition: 0.1s ;
+}
